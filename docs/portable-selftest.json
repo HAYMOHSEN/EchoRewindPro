@@ -15,14 +15,14 @@
       "ok": true,
       "critical": true,
       "detail": "numpy 2.3.5, Qt 6.10.3, 4 Qt modules, PortAudio PortAudio V19.7.0-devel, revision unknown",
-      "seconds": 0.2
+      "seconds": 0.19
     },
     {
       "check": "Qt platform, fonts and icons",
       "ok": true,
       "critical": true,
       "detail": "platform=windows, font=IBM Plex Sans Arabic",
-      "seconds": 0.49
+      "seconds": 0.05
     },
     {
       "check": "Data folder is writable",
@@ -43,43 +43,43 @@
       "ok": true,
       "critical": true,
       "detail": "Passed. Local path omitted.",
-      "seconds": 0.73
+      "seconds": 0.62
     },
     {
       "check": "Speech engine (sample transcription)",
       "ok": true,
       "critical": true,
-      "detail": "4.9s, language=en: Okay everyone, quick update before we move on. The final report is June x Tuesda",
-      "seconds": 5.09
+      "detail": "4.8s, language=en: Okay everyone, quick update before we move on. The final report is June x Tuesda",
+      "seconds": 5.05
     },
     {
       "check": "System sound capture (WASAPI loopback)",
       "ok": true,
       "critical": true,
-      "detail": "2 output(s); listening at 48000 Hz/2 ch; 0 frames in 1 s (0 is normal if nothing was playing)",
-      "seconds": 1.56
+      "detail": "2 output(s); listening at 48000 Hz/2 ch; 43200 frames in 1 s (0 is normal if nothing was playing)",
+      "seconds": 1.36
     },
     {
       "check": "Playback device",
       "ok": true,
       "critical": false,
       "detail": "default output index 13 at 48000 Hz",
-      "seconds": 0.05
+      "seconds": 0.03
     },
     {
       "check": "Global shortcuts",
       "ok": true,
       "critical": true,
       "detail": "RegisterHotKey works",
-      "seconds": 0.03
+      "seconds": 0.02
     },
     {
       "check": "Package identity and start-up task",
       "ok": true,
       "critical": false,
       "detail": "packaged=False, startup task state=disabled",
-      "seconds": 0.02
+      "seconds": 0.0
     }
   ],
-  "time": "2026-12-03 19:37:43"
+  "time": "2026-12-03 19:55:07"
 }

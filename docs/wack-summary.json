@@ -1,0 +1,137 @@
+{
+  "package": "EchoRewindPro_2.0.0.0_x64.msix",
+  "sha256": "e265743e6a06a5c862112142d6b9da890016192bcb6b3bc1669b45cca753aa11",
+  "test_date": "2026-12-03",
+  "kit": "10.0.28000.2957",
+  "overall": "PASS",
+  "partial": false,
+  "report_sha256": "e7fabaa7ea648b1edd0705bcfc09c77b1e833d3c8245122b8cf4fd32c2f69ff7",
+  "identity": {
+    "Name": "Jotech.EchoRewindPro",
+    "Publisher": "CN=73B709AB-BF94-4318-AE43-BAAA136F59D9",
+    "Version": "2.0.0.0",
+    "ProcessorArchitecture": "x64"
+  },
+  "tests": [
+    {
+      "name": "Install signed driver and executable files",
+      "required": false,
+      "result": "PASS"
+    },
+    {
+      "name": "User account control run level",
+      "required": false,
+      "result": "PASS"
+    },
+    {
+      "name": "Application count",
+      "required": false,
+      "result": "PASS"
+    },
+    {
+      "name": "App manifest",
+      "required": true,
+      "result": "PASS"
+    },
+    {
+      "name": "File association verbs",
+      "required": false,
+      "result": "PASS"
+    },
+    {
+      "name": "Registry checks",
+      "required": false,
+      "result": "PASS"
+    },
+    {
+      "name": "Enterprise Features",
+      "required": true,
+      "result": "PASS"
+    },
+    {
+      "name": "Resource Packages",
+      "required": true,
+      "result": "PASS"
+    },
+    {
+      "name": "Banned file analyzer",
+      "required": true,
+      "result": "PASS"
+    },
+    {
+      "name": "Private code signing",
+      "required": true,
+      "result": "PASS"
+    },
+    {
+      "name": "App resources",
+      "required": false,
+      "result": "PASS"
+    },
+    {
+      "name": "Branding",
+      "required": true,
+      "result": "PASS"
+    },
+    {
+      "name": "Debug configuration",
+      "required": false,
+      "result": "PASS"
+    },
+    {
+      "name": "Special use capabilities",
+      "required": true,
+      "result": "PASS"
+    },
+    {
+      "name": "ExclusiveTo attribute",
+      "required": true,
+      "result": "PASS"
+    },
+    {
+      "name": "Type location",
+      "required": true,
+      "result": "PASS"
+    },
+    {
+      "name": "Type name case-sensitivity",
+      "required": true,
+      "result": "PASS"
+    },
+    {
+      "name": "Type name correctness",
+      "required": true,
+      "result": "PASS"
+    },
+    {
+      "name": "General metadata correctness",
+      "required": false,
+      "result": "PASS"
+    },
+    {
+      "name": "Properties",
+      "required": true,
+      "result": "PASS"
+    },
+    {
+      "name": "Archive files usage",
+      "required": false,
+      "result": "PASS"
+    },
+    {
+      "name": "Blocked executables",
+      "required": false,
+      "result": "FAIL"
+    },
+    {
+      "name": "Platform appropriate files",
+      "required": false,
+      "result": "PASS"
+    },
+    {
+      "name": "DPIAwarenessValidation",
+      "required": true,
+      "result": "PASS"
+    }
+  ]
+}
