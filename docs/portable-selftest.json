@@ -1,0 +1,85 @@
+{
+  "app": "EchoRewind Pro",
+  "version": "2.0.0",
+  "passed": true,
+  "checks": [
+    {
+      "check": "Python runtime",
+      "ok": true,
+      "critical": true,
+      "detail": "3.12.12 64bit on Windows-11-10.0.26200-SP0",
+      "seconds": 0.0
+    },
+    {
+      "check": "Packages import",
+      "ok": true,
+      "critical": true,
+      "detail": "numpy 2.3.5, Qt 6.10.3, 4 Qt modules, PortAudio PortAudio V19.7.0-devel, revision unknown",
+      "seconds": 0.2
+    },
+    {
+      "check": "Qt platform, fonts and icons",
+      "ok": true,
+      "critical": true,
+      "detail": "platform=windows, font=IBM Plex Sans Arabic",
+      "seconds": 0.49
+    },
+    {
+      "check": "Data folder is writable",
+      "ok": true,
+      "critical": true,
+      "detail": "Passed. Local path omitted.",
+      "seconds": 0.0
+    },
+    {
+      "check": "Saved-moments database",
+      "ok": true,
+      "critical": true,
+      "detail": "SQLite 3.50.4",
+      "seconds": 0.05
+    },
+    {
+      "check": "Speech model files (checksums)",
+      "ok": true,
+      "critical": true,
+      "detail": "Passed. Local path omitted.",
+      "seconds": 0.73
+    },
+    {
+      "check": "Speech engine (sample transcription)",
+      "ok": true,
+      "critical": true,
+      "detail": "4.9s, language=en: Okay everyone, quick update before we move on. The final report is June x Tuesda",
+      "seconds": 5.09
+    },
+    {
+      "check": "System sound capture (WASAPI loopback)",
+      "ok": true,
+      "critical": true,
+      "detail": "2 output(s); listening at 48000 Hz/2 ch; 0 frames in 1 s (0 is normal if nothing was playing)",
+      "seconds": 1.56
+    },
+    {
+      "check": "Playback device",
+      "ok": true,
+      "critical": false,
+      "detail": "default output index 13 at 48000 Hz",
+      "seconds": 0.05
+    },
+    {
+      "check": "Global shortcuts",
+      "ok": true,
+      "critical": true,
+      "detail": "RegisterHotKey works",
+      "seconds": 0.03
+    },
+    {
+      "check": "Package identity and start-up task",
+      "ok": true,
+      "critical": false,
+      "detail": "packaged=False, startup task state=disabled",
+      "seconds": 0.02
+    }
+  ],
+  "time": "2026-12-03 19:37:43"
+}

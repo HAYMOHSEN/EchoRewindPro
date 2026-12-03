@@ -1,0 +1,126 @@
+{
+  "package": "EchoRewindPro_2.0.0.0_x64.msix",
+  "passed": true,
+  "checks": [
+    {
+      "check": "ZIP opens and lists entries",
+      "passed": true,
+      "detail": "1706 entries"
+    },
+    {
+      "check": "Last entries are AppxBlockMap.xml, [Content_Types].xml",
+      "passed": true,
+      "detail": "['AppxBlockMap.xml', '[Content_Types].xml']"
+    },
+    {
+      "check": "No duplicate entry names",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "All CRC-32 checksums valid",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Block map uses SHA-256",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Block map: every block hash, size and header matches",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Every payload file is in the block map",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "check": "Every part has a content type",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "check": "Manifest and block map resolve to the required content types",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Identity present",
+      "passed": true,
+      "detail": "Jotech.EchoRewindPro | CN=73B709AB-BF94-4318-AE43-BAAA136F59D9 | 2.0.0.0 | x64"
+    },
+    {
+      "check": "Identity name matches --expect-identity",
+      "passed": true,
+      "detail": "Jotech.EchoRewindPro"
+    },
+    {
+      "check": "Publisher matches --expect-publisher",
+      "passed": true,
+      "detail": "CN=73B709AB-BF94-4318-AE43-BAAA136F59D9"
+    },
+    {
+      "check": "Version has four parts and ends in .0 (Store rule)",
+      "passed": true,
+      "detail": "2.0.0.0"
+    },
+    {
+      "check": "Architecture is x64",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Target device family Windows.Desktop",
+      "passed": true,
+      "detail": "MinVersion 10.0.17763.0"
+    },
+    {
+      "check": "Application executable is in the package",
+      "passed": true,
+      "detail": "EchoRewindPro.exe"
+    },
+    {
+      "check": "Full-trust desktop entry point",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "All tile and logo images are in the package",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "check": "Tile images have the exact sizes the manifest needs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Start-up task is disabled by default and its exe exists",
+      "passed": true,
+      "detail": "EchoRewindProStartup -> EchoRewindProBackground.exe"
+    },
+    {
+      "check": "Capabilities are only runFullTrust",
+      "passed": true,
+      "detail": "['runFullTrust']"
+    },
+    {
+      "check": "Declared languages",
+      "passed": true,
+      "detail": "en-us, ar"
+    },
+    {
+      "check": "Installed paths stay under 260 characters",
+      "passed": true,
+      "detail": "longest entry 106 chars (+78 for the install folder)"
+    },
+    {
+      "check": "Package size",
+      "passed": true,
+      "detail": "372 MB on disk, 660 MB installed"
+    }
+  ]
+}
