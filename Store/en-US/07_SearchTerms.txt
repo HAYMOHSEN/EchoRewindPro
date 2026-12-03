@@ -1,0 +1,7 @@
+audio rewind
+instant replay
+transcribe audio
+lecture notes
+meeting notes
+speech to text
+arabic transcription

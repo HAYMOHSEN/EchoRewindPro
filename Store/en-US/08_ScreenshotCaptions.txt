@@ -1,0 +1,5 @@
+01  See how much recent PC audio is available to rewind.
+02  Select part of the waveform and read its timed transcript.
+03  Find saved moments and edit a transcript.
+04  Choose the sound output, memory length and appearance.
+05  Review shortcuts, privacy information and support options.

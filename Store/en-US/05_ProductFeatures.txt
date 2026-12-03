@@ -1,0 +1,20 @@
+Rewind the last 1–10 minutes of anything your PC played
+Open the Rewind panel from any app with Ctrl+Alt+Z
+Instant replay of the last 30 seconds with one shortcut
+Select any part on the waveform, or jump to the last 10 s to 2 min
+Slow down to 0.75× or speed up to 1.5× without changing the voice
+Clarity boost for quiet or muffled speakers
+On-device transcription with timed lines you can click to replay
+Arabic, English and many more languages, detected automatically
+Fast and Accurate speech models included in the app
+English translation of other languages with the Accurate model
+Save moments with transcript and, if you choose, the audio
+Search saved moments; Arabic search ignores diacritics
+Export WAV audio, plain text, SRT subtitles or Markdown
+Sound stays in memory; nothing is saved unless you choose to
+Memory cleared automatically when your PC locks or sleeps
+Works without an internet connection; no account, no ads
+Follows your default speakers or headphones automatically
+Pause listening or clear the memory at any time
+English and Arabic interface with light and dark themes
+Optional start with Windows, quietly in the notification area

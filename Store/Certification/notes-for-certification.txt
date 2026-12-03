@@ -1,0 +1,13 @@
+EchoRewind Pro keeps the last minutes of the sound the PC plays (WASAPI loopback of the default output) in memory and lets the user replay or transcribe it. No account or internet connection is needed; the app makes no network connections. Transcription runs locally with speech models included in the package.
+
+Quick test (3 minutes):
+1. Start the app. A short welcome tour appears; press Next twice, then Start listening.
+2. Play any video or audio with speech for 20-30 seconds. The waveform on the Listen page moves.
+3. Press Ctrl+Alt+Z (or the Rewind button). The Rewind panel opens with the last 30 seconds selected. Press Space to replay; try speed 0.75x.
+4. Press Transcribe. After a few seconds the speech appears as timed lines (first use starts the local speech engine).
+5. Press Save moment. Open Saved moments in the main window to see, edit, export or delete it.
+Ctrl+Alt+X replays the last 30 seconds without opening the panel.
+
+Closing the main window keeps the app in the notification area by design (it says so once); Quit is in the tray menu. "Start with Windows" uses the package's StartupTask, which is disabled until the user turns it on in Settings.
+If the test machine has no audio output device, the app shows "No sound device" and keeps trying; all pages remain usable.
+The app executable alias EchoRewindPro.exe --selftest runs a built-in installation check.

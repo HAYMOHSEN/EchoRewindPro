@@ -1,0 +1,1 @@
+Use Ctrl+1 through Ctrl+4 to move between Listen, Saved moments, Settings and About. Space toggles playback in the Rewind panel. English and Arabic layouts and light and dark themes are available.

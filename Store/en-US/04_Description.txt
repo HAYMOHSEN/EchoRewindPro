@@ -1,0 +1,13 @@
+Someone on a call gives a date, a lecturer says something you didn't catch, a video moves on before you understood. EchoRewind Pro is a rewind button for everything your PC plays.
+
+While it runs, EchoRewind keeps the last 1 to 10 minutes of your PC's sound in memory. Press Ctrl+Alt+Z from any app and the Rewind panel opens with that time on a waveform. Pick the last 15 seconds, the last minute, or drag to choose any part, and listen again. Slow speech down to 0.75× without the voice turning deep, or speed it up, and switch on Clarity boost when a speaker is quiet or muffled.
+
+Prefer reading? Press Transcribe and EchoRewind turns the selected part into timed text using speech models that run on your PC. It recognises Arabic, English and many other languages automatically. Choose Fast for quick results or Accurate for difficult audio and accents; Accurate can also give you an English translation of speech in other languages. Click any line to hear exactly that part again.
+
+When something matters, save it as a moment: the transcript, its timings and, if you choose, the audio. Saved moments are searchable (Arabic search ignores diacritics and letter variants) and can be exported as text, subtitles, Markdown or WAV audio.
+
+Privacy is the starting point, not an afterthought. The rolling audio buffer stays in memory. EchoRewind writes selected content to disk when you save a moment or export a file. By default the memory is cleared when your PC locks or sleeps. There is no account, no advertising and no tracking, and the app works without an internet connection.
+
+EchoRewind records the sound your PC plays through its speakers or headphones. It does not use your microphone, so it captures your voice only if your PC plays it back. Please respect the rules that apply where you live when other people's voices are involved.
+
+The interface is available in English and Arabic, with light and dark themes, keyboard shortcuts you can change, and a quiet tray icon that keeps it out of your way.

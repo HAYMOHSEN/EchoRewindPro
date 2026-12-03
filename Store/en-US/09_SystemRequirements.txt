@@ -1,0 +1,2 @@
+Minimum: Windows 10 version 1809 or later (64-bit), 4 GB RAM, about 700 MB of free disk space, speakers or headphones.
+Recommended: Windows 11, 8 GB RAM and a 4-core processor for the Accurate transcription model.

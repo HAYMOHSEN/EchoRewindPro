@@ -1,0 +1,26 @@
+# Exact runtime packages bundled in the Windows build (win_amd64, CPython 3.12).
+# The hashes pin the exact wheel files; tools/build_windows.py downloads them with --require-hashes.
+PySide6-Essentials==6.10.3 \
+    --hash=sha256:051a70e2df79cf1c012a208ad82a98e8de23ca7fe3b0f3344d07152d15705b59
+shiboken6==6.10.3 \
+    --hash=sha256:38261c88e87a1c32d1302b642b755470d2369c78af3c7d7d9e95d631f79b556c
+numpy==2.3.5 \
+    --hash=sha256:86945f2ee6d10cdfd67bcb4069c1662dd711f7e2a4343db5cecec06b87cf31aa
+PyAudioWPatch==0.2.12.9 \
+    --hash=sha256:963376e94f46c84e994eda4d25ffd62b712881ad5d611a4f4433bb5aa0bf7fa4
+sherpa-onnx==2.0.3 \
+    --hash=sha256:3bb7862b9e02c78deda2d201d56e1dacc203a1519d4b800782a471e1f0a9a18e
+sherpa-onnx-core==2.0.3 \
+    --hash=sha256:798ba3803b6461bac9eca5a7f3927f04e7a54173155e3f0479e6abd89bb4bc59
+winrt-runtime==4.2.1 \
+    --hash=sha256:c4c82b8aace86435f833059d583679e5dfb55260328609ddb8a8ba26bd79036c
+winrt-Windows.ApplicationModel==4!10.0.28000.2957 \
+    --hash=sha256:ec7ba3a99a3d23438d1dea8e19be665635c339a1bafa266ac5e3b051a6191759
+winrt-Windows.Foundation==4!10.0.28000.2957 \
+    --hash=sha256:0669de7ce480806a0f9a46d005837799e37f1738911b54c4bc04788b37974e69
+winrt-Windows.Foundation.Collections==4!10.0.28000.2957 \
+    --hash=sha256:0401c1b6ed512d1fdad8ba1571698e9000ebee6a69781db9a01994ffcc54a503
+winrt-Windows.Storage.Streams==4!10.0.28000.2957 \
+    --hash=sha256:e113832320f2e7f8b09cedfb400cb7eaf0ac769ad1f2038ddbe88801497916c4
+typing_extensions==4.16.0 \
+    --hash=sha256:481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8
