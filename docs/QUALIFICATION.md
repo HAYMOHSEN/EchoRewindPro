@@ -20,7 +20,7 @@ The test installation, temporary signing certificate and local trust entry were 
 
 ## Windows App Certification Kit
 
-WACK 10.0.28000.2957 completed four Desktop Bridge runs. Each ran all 24 tests.
+WACK 10.0.28000.2957 completed five Desktop Bridge runs. Each ran all 24 tests.
 
 | WACK input | Overall | Required tests |
 | --- | --- | --- |
@@ -28,6 +28,7 @@ WACK 10.0.28000.2957 completed four Desktop Bridge runs. Each ran all 24 tests.
 | [Test-signed MSIX file](wack-summary.json) | PASS | 13/13 passed |
 | [Developer Mode registration](wack-summary.json) | PASS | 13/13 passed |
 | [Installed signed package after upgrade](wack-summary.json) | WARNING | 12/13 passed, DPI warning |
+| [Fresh signed installation, repeat run](wack-summary.json) | WARNING | 12/13 passed, DPI warning |
 
 On the installed signed package, the DPI validator reported that it could not process the launcher under WindowsApps. The launcher embeds both PerMonitorV2 and true/pm. Windows confirmed PerMonitorV2 on the English and Arabic windows under both signed installation and Developer Mode registration. Both windows resized, saved geometry and exited cleanly. Recheck the installed-package warning on a clean Windows host. [Signed window observations](signed-201-dpi.txt)
 
@@ -37,7 +38,9 @@ In each run, ten optional tests passed and the optional **Blocked executables** 
 
 A fresh signed installation had the expected package full name and ordinary WindowsApps deployment. The installed launcher's SHA-256 matched the release launcher. Windows SDK Manifest Tool extracted embedded manifest resource 1 directly from the installed executable and validated it successfully. It contained `PerMonitorV2` and the legacy `true/pm` fallback. [Installed launcher inspection](installed-launcher-inspection.json)
 
-Windows canceled the elevation request for a fresh installed-package WACK run. This attempt produced no new WACK report. The earlier installed-package WARNING remains the latest completed result. Windows removed the test app. Removal of the temporary Trusted People certificate is awaiting administrator consent.
+The December 3 installed-package retry reproduced the DPI warning on a fresh signed installation. The WACK trace identified an infrastructure exception in `BinaryInfoClass.IsPerMonitorV2DPIAwarenessSet()`. The COM call returned `E_FAIL` while inspecting the WindowsApps launcher. The underlying reason for that error remains open. [DPI validator trace](wack-installed-dpi-trace-201.txt)
+
+After WACK finished, the test app was uninstalled. A separate check confirmed that the temporary certificate was absent from LocalMachine TrustedPeople and CurrentUser My, and the app was absent from the current user's installed packages. [Cleanup verification](wack-installed-repeat-cleanup.json)
 
 ## Clean Windows VM
 
