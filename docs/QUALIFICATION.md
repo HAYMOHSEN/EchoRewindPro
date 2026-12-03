@@ -33,9 +33,19 @@ On the installed signed package, the DPI validator reported that it could not pr
 
 In each run, ten optional tests passed and the optional **Blocked executables** check flagged bundled runtime references. Microsoft classifies optional Desktop Bridge tests as informational for Store onboarding. S-mode compatibility remains unverified. [Microsoft test guidance](https://learn.microsoft.com/en-us/windows/uwp/debug-test-perf/windows-desktop-bridge-app-tests)
 
+## Installed launcher inspection
+
+A fresh signed installation had the expected package full name and ordinary WindowsApps deployment. The installed launcher's SHA-256 matched the release launcher. Windows SDK Manifest Tool extracted embedded manifest resource 1 directly from the installed executable and validated it successfully. It contained `PerMonitorV2` and the legacy `true/pm` fallback. [Installed launcher inspection](installed-launcher-inspection.json)
+
+Windows canceled the elevation request for a fresh installed-package WACK run. This attempt produced no new WACK report. The earlier installed-package WARNING remains the latest completed result. Windows removed the test app. Removal of the temporary Trusted People certificate is awaiting administrator consent.
+
+## Clean Windows VM
+
+The local VirtualBox installation recognized the Windows 11 Enterprise Evaluation x64 installation media and reported unattended installation support. Both registered VMs belonged to other projects. One was running, and the available snapshot was captured during Windows Setup. Available physical memory ranged from 244 to 1,464 MiB during this check. A separate Windows 11 guest requires at least 4 GB. No clean guest result was obtained.
+
 ## Remaining release blockers
 
-- Exercise installation, launch, capture, replay, export and uninstall on a clean Windows x64 guest or device with an audio endpoint. The signed upgrade and WACK ran on the development PC. The last clean-guest check found no ready VM and 2.11 GiB of available host RAM.
+- Exercise installation, launch, capture, replay, export and uninstall on a clean Windows x64 guest or device with an audio endpoint. The signed upgrade and WACK ran on the development PC.
 
 - Verify USB or Bluetooth output changes, Narrator names and focus order in English and Arabic, and physical display scaling on the minimum supported Windows version.
 
