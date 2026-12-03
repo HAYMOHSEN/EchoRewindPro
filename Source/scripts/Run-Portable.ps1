@@ -5,7 +5,7 @@
   Usage: powershell -ExecutionPolicy Bypass -File .\Run-Portable.ps1 [-SelfTest]
 #>
 param(
-  [string]$Package = (Join-Path $PSScriptRoot "EchoRewindPro_2.0.0.0_x64.msix"),
+  [string]$Package = (Join-Path $PSScriptRoot "EchoRewindPro_2.0.1.0_x64.msix"),
   [string]$Folder  = (Join-Path $env:LOCALAPPDATA "EchoRewindPro-Portable"),
   [switch]$SelfTest
 )

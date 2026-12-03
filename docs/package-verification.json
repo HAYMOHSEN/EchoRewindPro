@@ -1,5 +1,5 @@
 {
-  "package": "EchoRewindPro_2.0.0.0_x64.msix",
+  "package": "EchoRewindPro_2.0.1.0_x64.msix",
   "passed": true,
   "checks": [
     {
@@ -50,7 +50,7 @@
     {
       "check": "Identity present",
       "passed": true,
-      "detail": "Jotech.EchoRewindPro | CN=73B709AB-BF94-4318-AE43-BAAA136F59D9 | 2.0.0.0 | x64"
+      "detail": "Jotech.EchoRewindPro | CN=73B709AB-BF94-4318-AE43-BAAA136F59D9 | 2.0.1.0 | x64"
     },
     {
       "check": "Identity name matches --expect-identity",
@@ -65,7 +65,7 @@
     {
       "check": "Version has four parts and ends in .0 (Store rule)",
       "passed": true,
-      "detail": "2.0.0.0"
+      "detail": "2.0.1.0"
     },
     {
       "check": "Architecture is x64",

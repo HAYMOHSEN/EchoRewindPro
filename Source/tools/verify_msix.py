@@ -30,7 +30,7 @@ NS = {"b": "http://schemas.microsoft.com/appx/2010/blockmap",
       "desktop": "http://schemas.microsoft.com/appx/manifest/desktop/windows10",
       "rescap": "http://schemas.microsoft.com/appx/manifest/foundation/windows10/restrictedcapabilities",
       "ct": "http://schemas.openxmlformats.org/package/2006/content-types"}
-INSTALL_PREFIX = len(r"C:\Program Files\WindowsApps\Jotech.EchoRewindPro_2.0.0.0_x64__0000000000000\\")
+INSTALL_PREFIX = len(r"C:\Program Files\WindowsApps\Jotech.EchoRewindPro_2.0.1.0_x64__0000000000000\\")
 
 
 def main() -> int:

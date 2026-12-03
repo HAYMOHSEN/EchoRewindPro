@@ -1,6 +1,6 @@
 {
   "app": "EchoRewind Pro",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "passed": true,
   "checks": [
     {
@@ -15,20 +15,20 @@
       "ok": true,
       "critical": true,
       "detail": "numpy 2.3.5, Qt 6.10.3, 4 Qt modules, PortAudio PortAudio V19.7.0-devel, revision unknown",
-      "seconds": 0.14
+      "seconds": 0.72
     },
     {
       "check": "Qt platform, fonts and icons",
       "ok": true,
       "critical": true,
       "detail": "platform=windows, font=IBM Plex Sans Arabic",
-      "seconds": 0.28
+      "seconds": 0.98
     },
     {
       "check": "Data folder is writable",
       "ok": true,
       "critical": true,
-      "detail": "Passed. Local path omitted.",
+      "detail": "[user]\\AppData\\Local\\Packages\\Jotech.EchoRewindPro_7ftfft0yzbp2p\\LocalState\\UpgradeAcceptance201r2",
       "seconds": 0.0
     },
     {
@@ -36,28 +36,28 @@
       "ok": true,
       "critical": true,
       "detail": "SQLite 3.50.4",
-      "seconds": 0.05
+      "seconds": 0.33
     },
     {
       "check": "Speech model files (checksums)",
       "ok": true,
       "critical": true,
-      "detail": "Passed. Local path omitted.",
-      "seconds": 0.67
+      "detail": "C:\\Program Files\\WindowsApps\\Jotech.EchoRewindPro_2.0.1.0_x64__7ftfft0yzbp2p\\models OK",
+      "seconds": 2.41
     },
     {
       "check": "Speech engine (sample transcription)",
       "ok": true,
       "critical": true,
-      "detail": "5.2s, language=en: Okay everyone, quick update before we move on. The final report is June x Tuesda",
-      "seconds": 5.3
+      "detail": "9.6s, language=en: Okay everyone, quick update before we move on. The final report is June x Tuesda",
+      "seconds": 9.81
     },
     {
       "check": "System sound capture (WASAPI loopback)",
       "ok": true,
       "critical": true,
-      "detail": "2 output(s); listening at 48000 Hz/2 ch; 42240 frames in 1 s (0 is normal if nothing was playing)",
-      "seconds": 1.58
+      "detail": "2 output(s); listening at 48000 Hz/2 ch; 0 frames in 1 s (0 is normal if nothing was playing)",
+      "seconds": 1.61
     },
     {
       "check": "Playback device",
@@ -71,15 +71,15 @@
       "ok": true,
       "critical": true,
       "detail": "RegisterHotKey works",
-      "seconds": 0.02
+      "seconds": 0.11
     },
     {
       "check": "Package identity and start-up task",
       "ok": true,
       "critical": false,
       "detail": "packaged=True, startup task state=disabled",
-      "seconds": 0.11
+      "seconds": 0.8
     }
   ],
-  "time": "2026-12-03 19:54:59"
+  "time": "2026-12-03 20:25:05"
 }

@@ -1,6 +1,6 @@
 """EchoRewind Pro: rewind, replay and transcribe the sound your PC just played."""
 
-__version__ = "2.0.0"
+__version__ = "2.0.1"
 APP_NAME = "EchoRewind Pro"
 APP_ID = "EchoRewindPro"          # data folder name; kept identical to version 1 so saved notes migrate
 PUBLISHER = "Jotech"

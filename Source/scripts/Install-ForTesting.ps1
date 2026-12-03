@@ -8,7 +8,7 @@
   Remove later with:  Get-AppxPackage -Name Jotech.EchoRewindPro | Remove-AppxPackage
 #>
 param(
-  [string]$Package = (Join-Path $PSScriptRoot "EchoRewindPro_2.0.0.0_x64.msix"),
+  [string]$Package = (Join-Path $PSScriptRoot "EchoRewindPro_2.0.1.0_x64.msix"),
   [string]$Folder  = (Join-Path $env:LOCALAPPDATA "EchoRewindPro-TestInstall")
 )
 $ErrorActionPreference = "Stop"

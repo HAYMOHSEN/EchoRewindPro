@@ -8,7 +8,7 @@
 param(
   [Parameter(Mandatory = $true)][string]$IdentityName,
   [string]$Publisher = "CN=73B709AB-BF94-4318-AE43-BAAA136F59D9",
-  [string]$Out = "..\Package\EchoRewindPro_2.0.0.0_x64.msix",
+  [string]$Out = "..\Package\EchoRewindPro_2.0.1.0_x64.msix",
   [string]$Python = "",
   [string]$MakeAppx = "${env:ProgramFiles(x86)}\Windows Kits\10\bin\10.0.28000.0\x64\makeappx.exe",
   [switch]$SkipTests

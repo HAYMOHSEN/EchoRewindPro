@@ -6,7 +6,7 @@ the package, writes those values into AppxManifest.xml, regenerates the block ma
 the result. Needs only Python 3.10+ (and Pillow for the image-size check).
 
 Usage:
-  python tools/repack_identity.py EchoRewindPro_2.0.0.0_x64.msix --identity-name 12345Jotech.EchoRewindPro
+  python tools/repack_identity.py EchoRewindPro_2.0.1.0_x64.msix --identity-name 12345Jotech.EchoRewindPro
          [--publisher CN=...] [--version 2.0.1.0] [--out EchoRewindPro_store.msix]
 """
 
