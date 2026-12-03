@@ -44,8 +44,18 @@ The [per-test summary](wack-summary.json) records the final report hash. The ori
 
 The package contains the original wheel notices, CPython license, model notice, font and icon licenses. The model hashes matched the project pins. The owner should retain the corresponding Qt sources and fulfill the source offer made in the bundled notices. See [Qt licensing](https://doc.qt.io/qt-6.10/licensing.html), [Whisper license](https://github.com/openai/whisper#license) and [Silero VAD license](https://github.com/snakers4/silero-vad/blob/master/LICENSE).
 
+## Clean Windows VM
+
+**Blocked on December 3, 2026.** The final x64 MSIX matched the SHA-256 recorded above. VirtualBox 7.2.22 was installed. Its inventory contained no dedicated clean EchoRewind Pro guest. The host reported 2.11 GiB of available physical memory at the latest check, below the 4 GB required for a Windows 11 guest. Guest installation, launch and uninstall remain untested. The earlier WACK and registered-package results came from the development PC. To close this check, use a clean Windows x64 guest with sufficient RAM and a virtual audio endpoint. The handover MSIX is unsigned. Developer Mode registration exercises its payload. Testing ordinary signed installation requires a trusted signed package.
+
+## Upgrade from a previous release
+
+**No earlier installer located on December 3, 2026.** All four local EchoRewind Pro MSIX manifests used the confirmed publisher, package name and version 2.0.0.0. The original delivery ZIP contained no MSIX, AppX, MSIX bundle or MSI. The private repository had no release or tag identifying a predecessor. An in-place Windows package upgrade and retention of customer data across that upgrade remain unverified. If an earlier release exists, install it, save a moment and settings, update in place, then reopen the moment and verify the settings.
+
+Two source-level migration checks passed on the development PC. They verified that a version 1 Arabic note retained its transcript and duration after migration, that reopening did not duplicate the note, and that the original database survived a simulated migration error. The targeted pytest run reported 2 passed and 20 deselected.
+
 ## Outstanding acceptance
 
-- Use a clean Windows x64 VM or device with speakers or a virtual audio endpoint. Exercise install, repeat launch, real speech capture and replay, save/reopen/export, USB or Bluetooth output changes and uninstall. Test an in-place update from an actual preceding package when available. The original installer was absent. The source-level v1 data migration test covers a narrower scenario.
+- Use a clean Windows x64 VM or device with speakers or a virtual audio endpoint. Exercise install, repeat launch, real speech capture and replay, save/reopen/export, USB or Bluetooth output changes and uninstall.
 - Check Narrator names, focus order and spoken feedback in both languages and the target display settings. Verify physical display scaling and layout on a minimum supported Windows 10 device if that target is retained.
 - Confirm the public privacy URL and support contact. The draft email comes from the supplied project. Commercial settings and market availability remain owner decisions.
