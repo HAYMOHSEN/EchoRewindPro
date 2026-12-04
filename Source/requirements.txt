@@ -1,0 +1,8 @@
+# Runtime dependencies for running from source (Python 3.12).
+PySide6-Essentials==6.10.3
+numpy==2.3.5
+sherpa-onnx==2.0.3
+PyAudioWPatch==0.2.12.9 ; sys_platform == "win32"
+winrt-runtime==4.2.1 ; sys_platform == "win32"
+winrt-Windows.ApplicationModel==4!10.0.28000.2957 ; sys_platform == "win32"
+winrt-Windows.Foundation==4!10.0.28000.2957 ; sys_platform == "win32"

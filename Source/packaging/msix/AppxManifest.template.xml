@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  EchoRewind Pro package manifest (template). tools/build_windows.py fills in:
+    {IDENTITY_NAME}  Package/Identity/Name from Partner Center (Product identity page)
+    {PUBLISHER}      Package/Identity/Publisher from Partner Center
+    {VERSION}        package version (app version + ".0")
+-->
+<Package
+  xmlns="http://schemas.microsoft.com/appx/manifest/foundation/windows10"
+  xmlns:uap="http://schemas.microsoft.com/appx/manifest/uap/windows10"
+  xmlns:uap3="http://schemas.microsoft.com/appx/manifest/uap/windows10/3"
+  xmlns:desktop="http://schemas.microsoft.com/appx/manifest/desktop/windows10"
+  xmlns:rescap="http://schemas.microsoft.com/appx/manifest/foundation/windows10/restrictedcapabilities"
+  IgnorableNamespaces="uap uap3 desktop rescap">
+
+  <Identity Name="{IDENTITY_NAME}" Publisher="{PUBLISHER}" Version="{VERSION}" ProcessorArchitecture="x64" />
+
+  <Properties>
+    <DisplayName>EchoRewind Pro</DisplayName>
+    <PublisherDisplayName>Jotech</PublisherDisplayName>
+    <Logo>Assets\StoreLogo.png</Logo>
+    <Description>Replay or read anything your PC just played. Save selected moments on your PC.</Description>
+  </Properties>
+
+  <Dependencies>
+    <TargetDeviceFamily Name="Windows.Desktop" MinVersion="10.0.17763.0" MaxVersionTested="10.0.26100.0" />
+  </Dependencies>
+
+  <Resources>
+    <Resource Language="en-us" />
+    <Resource Language="ar" />
+  </Resources>
+
+  <Applications>
+    <Application Id="EchoRewindPro" Executable="EchoRewindPro.exe" EntryPoint="Windows.FullTrustApplication">
+      <uap:VisualElements
+        DisplayName="EchoRewind Pro"
+        Description="Replay or read anything your PC just played."
+        BackgroundColor="transparent"
+        Square150x150Logo="Assets\Square150x150Logo.png"
+        Square44x44Logo="Assets\Square44x44Logo.png">
+        <uap:DefaultTile
+          Wide310x150Logo="Assets\Wide310x150Logo.png"
+          Square310x310Logo="Assets\Square310x310Logo.png"
+          Square71x71Logo="Assets\Square71x71Logo.png"
+          ShortName="EchoRewind">
+          <uap:ShowNameOnTiles>
+            <uap:ShowOn Tile="square150x150Logo" />
+            <uap:ShowOn Tile="wide310x150Logo" />
+            <uap:ShowOn Tile="square310x310Logo" />
+          </uap:ShowNameOnTiles>
+        </uap:DefaultTile>
+        <uap:SplashScreen Image="Assets\SplashScreen.png" BackgroundColor="#0B1727" />
+      </uap:VisualElements>
+      <Extensions>
+        <!-- "Start with Windows": off until the user turns it on in the app (Settings > General). -->
+        <desktop:Extension Category="windows.startupTask" Executable="EchoRewindProBackground.exe" EntryPoint="Windows.FullTrustApplication">
+          <desktop:StartupTask TaskId="EchoRewindProStartup" Enabled="false" DisplayName="EchoRewind Pro" />
+        </desktop:Extension>
+        <!-- Lets users start EchoRewindPro.exe (with its self-test option) from Run or a terminal. -->
+        <uap3:Extension Category="windows.appExecutionAlias" Executable="EchoRewindPro.exe" EntryPoint="Windows.FullTrustApplication">
+          <uap3:AppExecutionAlias>
+            <desktop:ExecutionAlias Alias="EchoRewindPro.exe" />
+          </uap3:AppExecutionAlias>
+        </uap3:Extension>
+      </Extensions>
+    </Application>
+  </Applications>
+
+  <Capabilities>
+    <rescap:Capability Name="runFullTrust" />
+  </Capabilities>
+</Package>

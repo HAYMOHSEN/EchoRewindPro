@@ -1,0 +1,28 @@
+[
+  {
+    "package": "EchoRewindPro_2.0.0.0_x64.msix",
+    "unsigned_sha256": "31e154a8a5ec05214393e17c2d60aa41f7e77975ff6a2455ee3452abb18a5260",
+    "test_signed_sha256": "910b80ab4d2b8025358d20e064f2e5e35f728d7feb22574225ed5f4b9c3fd596",
+    "added": [
+      "AppxMetadata/CodeIntegrity.cat",
+      "AppxSignature.p7x"
+    ],
+    "modified": [
+      "[Content_Types].xml"
+    ],
+    "identical_block_map": true
+  },
+  {
+    "package": "EchoRewindPro_2.0.1.0_x64.msix",
+    "unsigned_sha256": "dc080f2e6ee45a17d22070c7b0a9fc5d5ed57dc2b700f293199430c4e85c7a9d",
+    "test_signed_sha256": "1b32d2788eceea9479f12a94688f8e703543bf304b12aec4bed78beb22915050",
+    "added": [
+      "AppxMetadata/CodeIntegrity.cat",
+      "AppxSignature.p7x"
+    ],
+    "modified": [
+      "[Content_Types].xml"
+    ],
+    "identical_block_map": true
+  }
+]

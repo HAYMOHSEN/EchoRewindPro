@@ -1,0 +1,15 @@
+te.processhost.exe Information: 0 : 03/12/2026 10:06:43 م INFO:Obtaining application list from the manifest :C:\Program Files\WindowsApps\Jotech.EchoRewindPro_2.0.1.0_x64__7ftfft0yzbp2p\AppXManifest.xml
+te.processhost.exe Information: 0 : 03/12/2026 10:06:43 م INFO:Application installation directory :C:\Program Files\WindowsApps\Jotech.EchoRewindPro_2.0.1.0_x64__7ftfft0yzbp2p
+te.processhost.exe Information: 0 : 03/12/2026 10:06:43 م INFO:Manifest filepath:C:\Program Files\WindowsApps\Jotech.EchoRewindPro_2.0.1.0_x64__7ftfft0yzbp2p\AppXManifest.xml
+te.processhost.exe Information: 0 : 03/12/2026 10:06:43 م INFO:[GetDPIAwarenessApiCallingModules]
+te.processhost.exe Information: 0 : 03/12/2026 10:06:43 م INFO:Api user32.dll!SetProcessDpiAwarenessContext is called in the module :C:\Program Files\WindowsApps\Jotech.EchoRewindPro_2.0.1.0_x64__7ftfft0yzbp2p\runtime\Lib\site-packages\PySide6\plugins\platforms\qwindows.dll
+te.processhost.exe Information: 0 : 03/12/2026 10:06:43 م INFO:No number of DPI Aware API calls found in the Dependency Information XML:1
+te.processhost.exe Information: 0 : 03/12/2026 10:06:43 م INFO:Binary filename:C:\Program Files\WindowsApps\Jotech.EchoRewindPro_2.0.1.0_x64__7ftfft0yzbp2p\EchoRewindPro.exe
+te.processhost.exe Error: 0 : 03/12/2026 10:06:43 م EXCEPTION[Infrastructure]: Infrastructure part name: "d:\os\src\sdktools\appcert\src\tests\DPIAwarenessValidation.cs", Method name: "IsDPIAwarePackage" Line: 174,
+	 Comment: N/A
+	 Exception message: Error HRESULT E_FAIL has been returned from a call to a COM component.
+	 Exception trace:    at Microsoft.Windows.SoftwareLogo.BinaryInfo.Interop.BinaryInfoClass.IsPerMonitorV2DPIAwarenessSet()
+   at Microsoft.Windows.SoftwareLogo.Tests.DPIAwarenessValidation.DPIAwarenessValidation.AppManifestContainsDPIAwarenesElement(String fileNamePath, BinaryInfoClass binaryInfo)
+   at Microsoft.Windows.SoftwareLogo.Tests.DPIAwarenessValidation.DPIAwarenessValidation.IsDPIAwarePackage(String manifestFilePath, TaskResult taskResult)
+te.processhost.exe Warning: 0 : 03/12/2026 10:06:43 م WARNING:Jotech.EchoRewindPro_2.0.1.0_x64__7ftfft0yzbp2p is not DPI Aware.
+te.processhost.exe Information: 0 : 03/12/2026 10:06:43 م INFO:DPIAwarenessValidation Result: WARNING
