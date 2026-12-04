@@ -44,7 +44,7 @@ After WACK finished, the test app was uninstalled. A separate check confirmed th
 
 ## Clean Windows VM
 
-The local VirtualBox installation recognized the Windows 11 Enterprise Evaluation x64 installation media and reported unattended installation support. Both registered VMs belonged to other projects. One was running, and the available snapshot was captured during Windows Setup. Available physical memory ranged from 244 to 1,464 MiB during this check. A separate Windows 11 guest requires at least 4 GB. No clean guest result was obtained.
+On December 4 the Windows 11 Enterprise Evaluation guest was running with 4 GiB RAM, its network cable disconnected and virtual audio output disabled. EchoRewind was absent at baseline. WACK was already installed, so this guest cannot establish first use on a stock Windows image. The first signed-package attempt ended with access denied (0x80070005) before launch. The test package and temporary certificate were both absent afterward. A retry from a guest-local copy verified the signed MSIX hash and reached Windows administrator consent for the test helper. Windows reported the elevation request was canceled. The retry ended before installation. The guest confirmed the package and temporary certificate were absent. After restarting with a virtual USB keyboard and HD Audio output, Hani signed in. All 11 portable self-tests passed offline on Windows build 26300 from the hash-verified 2.0.1.0 payload. The guest detected a playback device, opened WASAPI loopback capture, and transcribed the bundled sample. Both English and Arabic windows opened and closed. Signed installation and guest WACK remain separate checks. The local handover includes the guest console evidence.
 
 ## Remaining release blockers
 
