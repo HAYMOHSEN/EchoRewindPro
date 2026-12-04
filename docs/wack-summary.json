@@ -770,6 +770,136 @@
           "result": "WARNING"
         }
       ]
+    },
+    "guest_installed": {
+      "test_date": "2026-12-04",
+      "os": "Microsoft Windows 11 Enterprise Evaluation",
+      "build": "10.0.26300.0",
+      "overall": "WARNING",
+      "partial": false,
+      "report_sha256": "ef8a204a670a69a19371e424e4025a6b89b78c10ed8ad59d12963a02f956c1f6",
+      "tests": [
+        {
+          "name": "Install signed driver and executable files",
+          "required": false,
+          "result": "PASS"
+        },
+        {
+          "name": "User account control run level",
+          "required": false,
+          "result": "PASS"
+        },
+        {
+          "name": "Application count",
+          "required": false,
+          "result": "PASS"
+        },
+        {
+          "name": "App manifest",
+          "required": true,
+          "result": "PASS"
+        },
+        {
+          "name": "File association verbs",
+          "required": false,
+          "result": "PASS"
+        },
+        {
+          "name": "Registry checks",
+          "required": false,
+          "result": "PASS"
+        },
+        {
+          "name": "Enterprise Features",
+          "required": true,
+          "result": "PASS"
+        },
+        {
+          "name": "Resource Packages",
+          "required": true,
+          "result": "PASS"
+        },
+        {
+          "name": "Banned file analyzer",
+          "required": true,
+          "result": "PASS"
+        },
+        {
+          "name": "Private code signing",
+          "required": true,
+          "result": "PASS"
+        },
+        {
+          "name": "App resources",
+          "required": false,
+          "result": "PASS"
+        },
+        {
+          "name": "Branding",
+          "required": true,
+          "result": "PASS"
+        },
+        {
+          "name": "Debug configuration",
+          "required": false,
+          "result": "PASS"
+        },
+        {
+          "name": "Special use capabilities",
+          "required": true,
+          "result": "PASS"
+        },
+        {
+          "name": "ExclusiveTo attribute",
+          "required": true,
+          "result": "PASS"
+        },
+        {
+          "name": "Type location",
+          "required": true,
+          "result": "PASS"
+        },
+        {
+          "name": "Type name case-sensitivity",
+          "required": true,
+          "result": "PASS"
+        },
+        {
+          "name": "Type name correctness",
+          "required": true,
+          "result": "PASS"
+        },
+        {
+          "name": "General metadata correctness",
+          "required": false,
+          "result": "PASS"
+        },
+        {
+          "name": "Properties",
+          "required": true,
+          "result": "PASS"
+        },
+        {
+          "name": "Archive files usage",
+          "required": false,
+          "result": "PASS"
+        },
+        {
+          "name": "Blocked executables",
+          "required": false,
+          "result": "FAIL"
+        },
+        {
+          "name": "Platform appropriate files",
+          "required": false,
+          "result": "PASS"
+        },
+        {
+          "name": "DPIAwarenessValidation",
+          "required": true,
+          "result": "WARNING"
+        }
+      ]
     }
   }
 }

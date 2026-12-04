@@ -20,7 +20,7 @@ The test installation, temporary signing certificate and local trust entry were 
 
 ## Windows App Certification Kit
 
-WACK 10.0.28000.2957 completed five Desktop Bridge runs. Each ran all 24 tests.
+WACK 10.0.28000.2957 completed six Desktop Bridge runs. Each ran all 24 tests.
 
 | WACK input | Overall | Required tests |
 | --- | --- | --- |
@@ -29,8 +29,9 @@ WACK 10.0.28000.2957 completed five Desktop Bridge runs. Each ran all 24 tests.
 | [Developer Mode registration](wack-summary.json) | PASS | 13/13 passed |
 | [Installed signed package after upgrade](wack-summary.json) | WARNING | 12/13 passed, DPI warning |
 | [Fresh signed installation, repeat run](wack-summary.json) | WARNING | 12/13 passed, DPI warning |
+| [Windows 11 Enterprise Evaluation guest, signed installation](wack-summary.json) | WARNING | 12/13 passed, DPI warning |
 
-On the installed signed package, the DPI validator reported that it could not process the launcher under WindowsApps. The launcher embeds both PerMonitorV2 and true/pm. Windows confirmed PerMonitorV2 on the English and Arabic windows under both signed installation and Developer Mode registration. Both windows resized, saved geometry and exited cleanly. Recheck the installed-package warning on a clean Windows host. [Signed window observations](signed-201-dpi.txt)
+On the installed signed package, the DPI validator reported that it could not process the launcher under WindowsApps. The launcher embeds both PerMonitorV2 and true/pm. Windows confirmed PerMonitorV2 on the English and Arabic windows under both signed installation and Developer Mode registration. Both windows resized, saved geometry and exited cleanly. The separate Windows evaluation guest also reproduced this warning. [Signed window observations](signed-201-dpi.txt)
 
 In each run, ten optional tests passed and the optional **Blocked executables** check flagged bundled runtime references. Microsoft classifies optional Desktop Bridge tests as informational for Store onboarding. S-mode compatibility remains unverified. [Microsoft test guidance](https://learn.microsoft.com/en-us/windows/uwp/debug-test-perf/windows-desktop-bridge-app-tests)
 
@@ -44,11 +45,13 @@ After WACK finished, the test app was uninstalled. A separate check confirmed th
 
 ## Clean Windows VM
 
-On December 4 the Windows 11 Enterprise Evaluation guest was running with 4 GiB RAM, its network cable disconnected and virtual audio output disabled. EchoRewind was absent at baseline. WACK was already installed, so this guest cannot establish first use on a stock Windows image. The first signed-package attempt ended with access denied (0x80070005) before launch. The test package and temporary certificate were both absent afterward. A retry from a guest-local copy verified the signed MSIX hash and reached Windows administrator consent for the test helper. Windows reported the elevation request was canceled. The retry ended before installation. The guest confirmed the package and temporary certificate were absent. After restarting with a virtual USB keyboard and HD Audio output, Hani signed in. All 11 portable self-tests passed offline on Windows build 26300 from the hash-verified 2.0.1.0 payload. The guest detected a playback device, opened WASAPI loopback capture, and transcribed the bundled sample. Both English and Arabic windows opened and closed. Signed installation and guest WACK remain separate checks. The local handover includes the guest console evidence.
+**Signed installation, launch and uninstall passed on December 4.** The offline Windows 11 Enterprise Evaluation guest (build 26300, 4 GiB RAM) had WACK preinstalled and no prior EchoRewind registration. Following two incomplete attempts, the verified test-signed 2.0.1.0 MSIX installed for the current user with Developer Mode registration off. All 11 installed self-tests passed, including sample speech transcription, saved moments and device detection. English and Arabic windows both opened. All 11 portable checks also passed, and both portable windows closed after launch. In the installed run the virtual HD Audio endpoint opened at 44.1 kHz stereo. Its one-second idle observation recorded zero frames. A separate portable run captured 62,622 frames through the same endpoint while the bundled speech fixture played.
+
+**Guest installed-package WACK returned WARNING.** The complete suite ran all 24 tests. Twelve required checks passed, and DPI awareness returned a warning. Ten optional checks passed and Blocked executables failed. The guest DPI trace recorded the same COM E_FAIL at the kit's PerMonitorV2 inspection call as the development PC. The package and temporary trusted certificate were both absent after cleanup. This guest supplies independent deployment evidence. First use on a stock Windows image remains unverified because the guest already contained WACK.
 
 ## Remaining release blockers
 
-- Exercise installation, launch, capture, replay, export and uninstall on a clean Windows x64 guest or device with an audio endpoint. The signed upgrade and WACK ran on the development PC.
+- Complete the user-driven capture, replay, save/reopen and export workflow and confirm first-use behavior on a stock Windows x64 image. The offline evaluation guest verified signed installation, launch and uninstall.
 
 - Verify USB or Bluetooth output changes, Narrator names and focus order in English and Arabic, and physical display scaling on the minimum supported Windows version.
 
